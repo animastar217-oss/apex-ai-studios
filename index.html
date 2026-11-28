@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Apex AI Studios builds professional websites, web applications and AI-powered digital solutions.">
+
+  <title>Apex AI Studios | Digital Solutions</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #252b35;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5eaf0;
+      padding: 18px 7%;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      max-width: 1150px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #1769c2;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #303846;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #1769c2;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 22px;
+    }
+
+    .hero {
+      background: #f2f7fd;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      color: #172c46;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: #596779;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1769c2;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #10549e;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      color: #172c46;
+      margin-bottom: 15px;
+    }
+
+    .section-description {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 40px;
+      color: #697586;
+    }
+
+    .about-text {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      color: #596779;
+    }
+
+    .services {
+      background: #f7f9fc;
+    }
+
+    .service-grid,
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px 22px;
+      border: 1px solid #e5eaf0;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      color: #1769c2;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #687586;
+      font-size: 14px;
+    }
+
+    .portfolio-card {
+      background: #f2f7fd;
+      padding: 28px 22px;
+      border-radius: 8px;
+      border: 1px solid #e5eaf0;
+    }
+
+    .portfolio-card h3 {
+      color: #172c46;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      text-align: center;
+      background: #f2f7fd;
+    }
+
+    .contact p {
+      color: #596779;
+      margin: 15px auto 25px;
+    }
+
+    footer {
+      background: #172c46;
+      color: #ffffff;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 15px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      nav ul {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero {
+        padding: 75px 18px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .service-grid,
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">APEX AI STUDIOS</div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>Building Digital Solutions</h1>
+
+        <p>
+          We create professional websites,
+          web applications and AI-powered
+          solutions to help businesses grow.
+        </p>
+
+        <a href="#services" class="btn">
+          Explore Our Services
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Us</h2>
+
+        <p class="section-description">
+          Your Digital Development Partner
+        </p>
+
+        <div class="about-text">
+          <p>
+            Apex AI Studios is a digital development
+            studio focused on creating useful,
+            reliable and professional digital solutions.
+            Our goal is to help businesses establish
+            and improve their online presence through
+            modern technology.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+
+        <p class="section-description">
+          Digital solutions for modern businesses.
+        </p>
+
+        <div class="service-grid">
+
+          <div class="card">
+            <h3>Website Development</h3>
+            <p>
+              Professional and responsive websites
+              for businesses, restaurants and brands.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Web Applications</h3>
+            <p>
+              Custom web applications designed
+              around business requirements.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>AI Solutions</h3>
+            <p>
+              Practical AI-powered tools and
+              automation solutions for businesses.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Our Portfolio</h2>
+
+        <p class="section-description">
+          Explore our creative work and concepts.
+        </p>
+
+        <div class="portfolio-grid">
+
+          <div class="portfolio-card">
+            <h3>Luxury Restaurant Website</h3>
+            <p>
+              A premium restaurant website concept
+              focused on presentation and user experience.
+            </p>
+            <p><strong>Status:</strong> Concept Project</p>
+          </div>
+
+          <div class="portfolio-card">
+            <h3>Business Website</h3>
+            <p>
+              A clean website concept for a
+              modern business.
+            </p>
+            <p><strong>Status:</strong> Coming Soon</p>
+          </div>
+
+          <div class="portfolio-card">
+            <h3>AI Project</h3>
+            <p>
+              Exploring useful AI-powered
+              digital solutions.
+            </p>
+            <p><strong>Status:</strong> Coming Soon</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="" id="contact">
+      <div class="container">
+        <h2 class="section-title">Let's Work Together</h2>
+
+        <p>
+          Have a project idea?
+          We would love to hear about it.
+        </p>
+
+        <p>
+          Contact details will be added soon.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 Apex AI Studios.
+      All Rights Reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
