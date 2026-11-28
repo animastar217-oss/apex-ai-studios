@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Royale - A luxury fine dining experience.">
+  <title>Maison Royale | Fine Dining</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #11100e;
+      color: #f5efe5;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #39332a;
+      position: sticky;
+      top: 0;
+      background: #11100e;
+      z-index: 10;
+    }
+
+    .logo {
+      color: #d6b879;
+      font-size: 23px;
+      letter-spacing: 3px;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #eee4d3;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #d6b879;
+    }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 70px 20px;
+      background:
+        linear-gradient(#0009, #000b),
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .eyebrow {
+      color: #d6b879;
+      letter-spacing: 5px;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.15;
+      margin: 20px 0;
+      font-weight: normal;
+    }
+
+    .hero p {
+      color: #e0d7ca;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 30px;
+      background: #c5a66a;
+      color: #17130d;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .btn:hover {
+      background: #e2c993;
+    }
+
+    section {
+      padding: 85px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #d6b879;
+      font-size: 36px;
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    .description {
+      text-align: center;
+      color: #bdb3a5;
+      max-width: 650px;
+      margin: 0 auto 45px;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+      color: #c9c0b3;
+    }
+
+    .menu {
+      background: #191714;
+    }
+
+    .menu-grid {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .menu-card {
+      background: #211e19;
+      border: 1px solid #40382d;
+      overflow: hidden;
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .menu-info {
+      padding: 22px;
+    }
+
+    .menu-info h3 {
+      color: #d6b879;
+      margin-bottom: 10px;
+    }
+
+    .menu-info p {
+      color: #c0b6a8;
+      font-size: 14px;
+    }
+
+    .experience {
+      text-align: center;
+      background: #252018;
+    }
+
+    .experience p {
+      max-width: 650px;
+      margin: 20px auto 30px;
+      color: #d0c5b5;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #080807;
+      color: #9e9588;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+
+      .hero {
+        min-height: 500px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">MAISON ROYALE</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">An Extraordinary Experience</div>
+        <h1>The Art of Fine Dining</h1>
+        <p>
+          Discover exceptional flavours, elegant surroundings
+          and unforgettable moments at Maison Royale.
+        </p>
+        <a href="#menu" class="btn">EXPLORE OUR MENU</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">Our Story</h2>
+      <p class="description">A passion for exceptional dining.</p>
+
+      <div class="about">
+        <p>
+          Maison Royale is a fictional luxury restaurant concept
+          created to celebrate fine dining, thoughtful hospitality
+          and beautiful food. Every detail is designed to make
+          each visit memorable.
+        </p>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <h2 class="section-title">Our Signature Selection</h2>
+      <p class="description">
+        A glimpse into our imagined culinary experience.
+      </p>
+
+      <div class="menu-grid">
+
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Fresh gourmet salad">
+          <div class="menu-info">
+            <h3>Garden Elegance</h3>
+            <p>A fresh and colourful seasonal creation.</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80" alt="Fine dining main course">
+          <div class="menu-info">
+            <h3>Royal Signature</h3>
+            <p>A thoughtfully presented signature main course.</p>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80" alt="Gourmet dessert">
+          <div class="menu-info">
+            <h3>Golden Indulgence</h3>
+            <p>A delightful finish to an elegant evening.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="experience">
+      <h2 class="section-title">An Evening to Remember</h2>
+      <p>
+        Experience an atmosphere where thoughtful design,
+        warm hospitality and culinary creativity come together.
+      </p>
+      <a href="#contact" class="btn">GET IN TOUCH</a>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="description">
+        Interested in this restaurant concept?
+        Get in touch with Apex AI Studios.
+      </p>
+      <a href="mailto:contact.apexaistudios@gmail.com?subject=Maison%20Royale%20Website%20Enquiry" class="btn">
+        CONTACT APEX AI STUDIOS
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Maison Royale — A Fictional Portfolio Concept</p>
+    <p>Designed by Apex AI Studios | 2026</p>
+  </footer>
+
+</body>
+</html>
